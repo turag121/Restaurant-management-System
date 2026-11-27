@@ -1,0 +1,351 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Restaurant management System_c#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|e:\\restaurant management system_c#\\view\\admincustomers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:view\\admincustomers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\view\\admincustomers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:view\\admincustomers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\controller\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:controller\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\model\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:model\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\model\\foods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:model\\foods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\model\\logins.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:model\\logins.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\model\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:model\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\model\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:model\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\model\\admins.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:model\\admins.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\model\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:model\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\controller\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:controller\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\controller\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:controller\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\model\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:model\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\view\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:view\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\view\\forgetpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:view\\forgetpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\view\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:view\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\view\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:view\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|E:\\Restaurant management System_c#\\view\\adminlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1C71EABC-9F74-4350-B3E9-49D73613DAE0}|FoodDeliverySystem.csproj|solutionrelative:view\\adminlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminCustomers.cs",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\View\\AdminCustomers.cs",
+              "RelativeDocumentMoniker": "View\\AdminCustomers.cs",
+              "ToolTip": "E:\\Restaurant management System_c#\\View\\AdminCustomers.cs",
+              "RelativeToolTip": "View\\AdminCustomers.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAA7wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T04:12:51.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminCustomers.cs [Design]",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\View\\AdminCustomers.cs",
+              "RelativeDocumentMoniker": "View\\AdminCustomers.cs",
+              "ToolTip": "C:\\Users\\tahmi\\Desktop\\FoodDeliverySystem\\View\\AdminCustomers.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T04:12:48.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\Controller\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Controller\\CustomerController.cs",
+              "ToolTip": "E:\\Restaurant management System_c#\\Controller\\CustomerController.cs",
+              "RelativeToolTip": "Controller\\CustomerController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T04:08:36.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Customers.cs",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\Model\\Customers.cs",
+              "RelativeDocumentMoniker": "Model\\Customers.cs",
+              "ToolTip": "E:\\Restaurant management System_c#\\Model\\Customers.cs",
+              "RelativeToolTip": "Model\\Customers.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T04:08:25.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Order.cs",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\Model\\Order.cs",
+              "RelativeDocumentMoniker": "Model\\Order.cs",
+              "ToolTip": "E:\\Restaurant management System_c#\\Model\\Order.cs",
+              "RelativeToolTip": "Model\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T03:12:42.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LogIn.cs",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\Model\\LogIn.cs",
+              "RelativeDocumentMoniker": "Model\\LogIn.cs",
+              "ToolTip": "E:\\Restaurant management System_c#\\Model\\LogIn.cs",
+              "RelativeToolTip": "Model\\LogIn.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA0wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T03:12:24.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Foods.cs",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\Model\\Foods.cs",
+              "RelativeDocumentMoniker": "Model\\Foods.cs",
+              "ToolTip": "E:\\Restaurant management System_c#\\Model\\Foods.cs",
+              "RelativeToolTip": "Model\\Foods.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T03:10:50.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Food.cs",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\Model\\Food.cs",
+              "RelativeDocumentMoniker": "Model\\Food.cs",
+              "ToolTip": "E:\\Restaurant management System_c#\\Model\\Food.cs",
+              "RelativeToolTip": "Model\\Food.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T03:10:45.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\Model\\Employee.cs",
+              "RelativeDocumentMoniker": "Model\\Employee.cs",
+              "ToolTip": "E:\\Restaurant management System_c#\\Model\\Employee.cs",
+              "RelativeToolTip": "Model\\Employee.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T03:10:18.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Admins.cs",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\Model\\Admins.cs",
+              "RelativeDocumentMoniker": "Model\\Admins.cs",
+              "ToolTip": "E:\\Restaurant management System_c#\\Model\\Admins.cs",
+              "RelativeToolTip": "Model\\Admins.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T03:09:47.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\Model\\Admin.cs",
+              "RelativeDocumentMoniker": "Model\\Admin.cs",
+              "ToolTip": "E:\\Restaurant management System_c#\\Model\\Admin.cs",
+              "RelativeToolTip": "Model\\Admin.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T03:09:39.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\Controller\\OrderController.cs",
+              "RelativeDocumentMoniker": "Controller\\OrderController.cs",
+              "ToolTip": "E:\\Restaurant management System_c#\\Controller\\OrderController.cs",
+              "RelativeToolTip": "Controller\\OrderController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T03:09:34.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LogInController.cs",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\Controller\\LogInController.cs",
+              "RelativeDocumentMoniker": "Controller\\LogInController.cs",
+              "ToolTip": "E:\\Restaurant management System_c#\\Controller\\LogInController.cs",
+              "RelativeToolTip": "Controller\\LogInController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T03:09:28.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\Restaurant management System_c#\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T03:04:28.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LogIns.cs",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\Model\\LogIns.cs",
+              "RelativeDocumentMoniker": "Model\\LogIns.cs",
+              "ToolTip": "E:\\Restaurant management System_c#\\Model\\LogIns.cs",
+              "RelativeToolTip": "Model\\LogIns.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T10:33:01.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LogInForm.cs [Design]",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\View\\LogInForm.cs",
+              "RelativeDocumentMoniker": "View\\LogInForm.cs",
+              "ToolTip": "C:\\Users\\tahmi\\Desktop\\FoodDeliverySystem\\View\\LogInForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T02:23:21.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ForgetPassword.cs",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\View\\ForgetPassword.cs",
+              "RelativeDocumentMoniker": "View\\ForgetPassword.cs",
+              "ToolTip": "E:\\Restaurant management System_c#\\View\\ForgetPassword.cs",
+              "RelativeToolTip": "View\\ForgetPassword.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T02:22:49.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\View\\Cart.cs",
+              "RelativeDocumentMoniker": "View\\Cart.cs",
+              "ToolTip": "E:\\Restaurant management System_c#\\View\\Cart.cs",
+              "RelativeToolTip": "View\\Cart.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwIsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T21:32:27.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Orders.cs",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\Model\\Orders.cs",
+              "RelativeDocumentMoniker": "Model\\Orders.cs",
+              "ToolTip": "E:\\Restaurant management System_c#\\Model\\Orders.cs",
+              "RelativeToolTip": "Model\\Orders.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAcwLEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T21:13:35.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AdminLogIn.cs [Design]",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\View\\AdminLogIn.cs",
+              "RelativeDocumentMoniker": "View\\AdminLogIn.cs",
+              "ToolTip": "C:\\Users\\tahmi\\Desktop\\FoodDeliverySystem\\View\\AdminLogIn.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T09:42:05.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LogInForm.cs",
+              "DocumentMoniker": "E:\\Restaurant management System_c#\\View\\LogInForm.cs",
+              "RelativeDocumentMoniker": "View\\LogInForm.cs",
+              "ToolTip": "E:\\Restaurant management System_c#\\View\\LogInForm.cs",
+              "RelativeToolTip": "View\\LogInForm.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAADwv10AAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T02:23:24.898Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
